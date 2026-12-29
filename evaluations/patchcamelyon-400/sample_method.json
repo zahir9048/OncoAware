@@ -1,0 +1,35 @@
+{
+  "dataset": "KE9037/PatchCamelyon",
+  "split": "test",
+  "seed": 20261229,
+  "windows": [
+    1395,
+    2993,
+    3738,
+    5649,
+    6935,
+    9545,
+    10799,
+    11856,
+    14500,
+    16047,
+    17540,
+    18271,
+    21112,
+    21361,
+    24010,
+    25582,
+    26578,
+    29026,
+    29601,
+    32511
+  ],
+  "rows_per_window": 45,
+  "n_per_label": 200,
+  "excluded_prior_rows": [
+    0,
+    1
+  ],
+  "deduplicated_by": "slide and coordinates",
+  "original_metadata_sha256": "88872bc3dd1c6e0eb42b383aae696bf6bf08629589265e570beb269e7119ded0"
+}

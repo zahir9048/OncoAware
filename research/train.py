@@ -17,7 +17,7 @@ from torchvision.models import ResNet18_Weights, resnet18
 from wilds import get_dataset
 
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 MEAN = (0.485, 0.456, 0.406)
 STD = (0.229, 0.224, 0.225)
 

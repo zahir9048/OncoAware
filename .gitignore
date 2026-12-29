@@ -8,3 +8,10 @@ __pycache__/
 *.pth
 *.log
 *.tmp
+
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.env.local
+/frontend/src/data/imported.json
+/backend/.env
+/backend/models/

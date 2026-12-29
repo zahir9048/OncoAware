@@ -1,0 +1,346 @@
+{
+  "dataset": "KE9037/PatchCamelyon",
+  "split": "test",
+  "patches": 400,
+  "positive_patches": 200,
+  "source_slides": 117,
+  "batch_size": 25,
+  "referral_budget_pct": 0,
+  "mc_passes": 30,
+  "mc_base_seed": 2026,
+  "mc_seed_rule": "base seed plus zero-based batch index, reused across both operating points",
+  "timing_device": [
+    "cpu"
+  ],
+  "timing_method": "API inference_ms after one warm-up batch per checkpoint mode, excluding checkpoint loading, decoding and HTTP",
+  "sample_manifest_sha256": "1ca65e104c74cb6ce2aaab250177a7b493141efeb69f0b8d415c2aa392abb7b9",
+  "image_fingerprints_sha256": "847149281513d80cf97aa56e1cabc8f3142bbda1a19ddbf07e8d88eb6bae5845",
+  "checkpoint_digests": {
+    "oncoaware-stain-resnet18.pt": "4a819664dc857781560038d8ec4694230a796a49dcc37e6c0a54e56f15fff1fe",
+    "oncoaware-original-resnet18-best.pt": "17958fbada04bbc15756129b742d33776ab128ad75251f534e0bc6ff65daccbb",
+    "oncoaware-mc-dropout-resnet18-best.pt": "81955080f02894930981aa31b059fbda78c381689524b76ce824af513cd29358"
+  },
+  "measured_utc": "2026-12-29T21:46:55.187317+00:00",
+  "models": {
+    "original": {
+      "label": "Original ResNet-18",
+      "mode": "deterministic",
+      "operating_points": {
+        "balanced_accuracy": {
+          "threshold": 0.6782180070877075,
+          "correct": 224,
+          "accuracy": 0.56,
+          "precision": 0.8157894736842105,
+          "sensitivity": 0.155,
+          "specificity": 0.965,
+          "f1": 0.2605042016806723,
+          "balanced_accuracy": 0.5599999999999999,
+          "confusion": {
+            "tn": 193,
+            "fp": 7,
+            "fn": 169,
+            "tp": 31
+          },
+          "batch_inference_ms_mean": 108.11368124268483,
+          "batch_inference_ms_median": 109.5463001402095,
+          "inference_ms_per_patch": 4.324547249707393,
+          "batch_inference_ms": [
+            105.9455000795424,
+            117.32439999468625,
+            97.14780002832413,
+            109.68970018438995,
+            116.06529983691871,
+            114.77419990114868,
+            112.35659988597035,
+            116.3646001368761,
+            95.7305000629276,
+            112.87859990261495,
+            108.19600010290742,
+            109.40290009602904,
+            103.55699993669987,
+            110.13359995558858,
+            98.09609991498291,
+            102.15609986335039
+          ]
+        },
+        "sensitivity_focused": {
+          "threshold": 0.3914440870285034,
+          "correct": 227,
+          "accuracy": 0.5675,
+          "precision": 0.7547169811320755,
+          "sensitivity": 0.2,
+          "specificity": 0.935,
+          "f1": 0.31620553359683795,
+          "balanced_accuracy": 0.5675,
+          "confusion": {
+            "tn": 187,
+            "fp": 13,
+            "fn": 160,
+            "tp": 40
+          },
+          "batch_inference_ms_mean": 105.65855629101861,
+          "batch_inference_ms_median": 103.81020011845976,
+          "inference_ms_per_patch": 4.2263422516407445,
+          "batch_inference_ms": [
+            92.4539000261575,
+            98.55880006216466,
+            94.84659996815026,
+            114.31089998222888,
+            99.01560004800558,
+            105.2716001868248,
+            116.7510999366641,
+            112.49230010434985,
+            102.34880005009472,
+            112.93569998815656,
+            115.11990008875728,
+            94.76109989918768,
+            96.7737000901252,
+            114.24610018730164,
+            102.23870002664626,
+            118.41210001148283
+          ]
+        }
+      }
+    },
+    "stain": {
+      "label": "Stain-augmented ResNet-18",
+      "mode": "deterministic",
+      "operating_points": {
+        "balanced_accuracy": {
+          "threshold": 0.7421525716781616,
+          "correct": 251,
+          "accuracy": 0.6275,
+          "precision": 0.8148148148148148,
+          "sensitivity": 0.33,
+          "specificity": 0.925,
+          "f1": 0.4697508896797153,
+          "balanced_accuracy": 0.6275000000000001,
+          "confusion": {
+            "tn": 185,
+            "fp": 15,
+            "fn": 134,
+            "tp": 66
+          },
+          "batch_inference_ms_mean": 99.61738751735538,
+          "batch_inference_ms_median": 100.5490500247106,
+          "inference_ms_per_patch": 3.9846955006942153,
+          "batch_inference_ms": [
+            94.50250002555549,
+            98.37720007635653,
+            95.50229995511472,
+            102.72089997306466,
+            106.39910004101694,
+            109.66799990274012,
+            106.17200005799532,
+            81.46409993059933,
+            87.47090003453195,
+            88.05180015042424,
+            112.36839997582138,
+            95.07229994051158,
+            97.8986001573503,
+            111.33179999887943,
+            103.00799994729459,
+            103.87030011042953
+          ]
+        },
+        "sensitivity_focused": {
+          "threshold": 0.26306238770484924,
+          "correct": 255,
+          "accuracy": 0.6375,
+          "precision": 0.7272727272727273,
+          "sensitivity": 0.44,
+          "specificity": 0.835,
+          "f1": 0.5482866043613707,
+          "balanced_accuracy": 0.6375,
+          "confusion": {
+            "tn": 167,
+            "fp": 33,
+            "fn": 112,
+            "tp": 88
+          },
+          "batch_inference_ms_mean": 99.58056251343805,
+          "batch_inference_ms_median": 97.74815011769533,
+          "inference_ms_per_patch": 3.983222500537522,
+          "batch_inference_ms": [
+            87.80100010335445,
+            102.427699835971,
+            96.86000016517937,
+            109.47189992293715,
+            93.01969991065562,
+            98.63630007021129,
+            111.70899984426796,
+            95.81479988992214,
+            102.57040010765195,
+            92.38000004552305,
+            106.59470013342798,
+            116.3656001444906,
+            94.07390002161264,
+            108.83480007760227,
+            91.36230009607971,
+            85.36689984612167
+          ]
+        }
+      }
+    },
+    "dropout_off": {
+      "label": "Fine-tuned ResNet-18 \u00b7 Deterministic",
+      "mode": "deterministic",
+      "operating_points": {
+        "balanced_accuracy": {
+          "threshold": 0.5043831467628479,
+          "correct": 231,
+          "accuracy": 0.5775,
+          "precision": 0.7540983606557377,
+          "sensitivity": 0.23,
+          "specificity": 0.925,
+          "f1": 0.3524904214559387,
+          "balanced_accuracy": 0.5775,
+          "confusion": {
+            "tn": 185,
+            "fp": 15,
+            "fn": 154,
+            "tp": 46
+          },
+          "batch_inference_ms_mean": 106.44342500017956,
+          "batch_inference_ms_median": 103.06780005339533,
+          "inference_ms_per_patch": 4.257737000007182,
+          "batch_inference_ms": [
+            112.47709998860955,
+            106.92569985985756,
+            113.75670018605888,
+            95.07340006530285,
+            101.10490000806749,
+            102.30619995854795,
+            96.20160004124045,
+            100.4812999162823,
+            111.51960003189743,
+            103.82940014824271,
+            115.08830008096993,
+            102.07889997400343,
+            122.56240006536245,
+            96.85819991864264,
+            95.73509986512363,
+            127.09599989466369
+          ]
+        },
+        "sensitivity_focused": {
+          "threshold": 0.20456740260124207,
+          "correct": 229,
+          "accuracy": 0.5725,
+          "precision": 0.6986301369863014,
+          "sensitivity": 0.255,
+          "specificity": 0.89,
+          "f1": 0.37362637362637363,
+          "balanced_accuracy": 0.5725,
+          "confusion": {
+            "tn": 178,
+            "fp": 22,
+            "fn": 149,
+            "tp": 51
+          },
+          "batch_inference_ms_mean": 118.75811252684798,
+          "batch_inference_ms_median": 110.86575000081211,
+          "inference_ms_per_patch": 4.750324501073919,
+          "batch_inference_ms": [
+            93.20789994671941,
+            98.35200011730194,
+            117.94620007276535,
+            106.4051000867039,
+            107.67329996451735,
+            95.42790008708835,
+            100.95850005745888,
+            101.89980012364686,
+            97.77640015818179,
+            115.71289994753897,
+            132.90639990009367,
+            114.05820003710687,
+            146.91259991377592,
+            139.33130004443228,
+            162.7414000686258,
+            168.81989990361035
+          ]
+        }
+      }
+    },
+    "dropout": {
+      "label": "Fine-tuned ResNet-18 \u00b7 MC dropout",
+      "mode": "mc",
+      "operating_points": {
+        "balanced_accuracy": {
+          "threshold": 0.5232382188240687,
+          "correct": 231,
+          "accuracy": 0.5775,
+          "precision": 0.7540983606557377,
+          "sensitivity": 0.23,
+          "specificity": 0.925,
+          "f1": 0.3524904214559387,
+          "balanced_accuracy": 0.5775,
+          "confusion": {
+            "tn": 185,
+            "fp": 15,
+            "fn": 154,
+            "tp": 46
+          },
+          "batch_inference_ms_mean": 172.1902312419843,
+          "batch_inference_ms_median": 175.1432999735698,
+          "inference_ms_per_patch": 6.887609249679372,
+          "batch_inference_ms": [
+            159.8674999549985,
+            189.30010008625686,
+            179.30549988523126,
+            181.61349999718368,
+            166.53869999572635,
+            157.47270011343062,
+            165.9594001248479,
+            176.83240002952516,
+            177.91219986975193,
+            173.45419991761446,
+            178.3483000472188,
+            184.98010002076626,
+            179.90089999511838,
+            153.56640005484223,
+            172.56549978628755,
+            157.42629999294877
+          ]
+        },
+        "sensitivity_focused": {
+          "threshold": 0.20686939309040706,
+          "correct": 229,
+          "accuracy": 0.5725,
+          "precision": 0.6986301369863014,
+          "sensitivity": 0.255,
+          "specificity": 0.89,
+          "f1": 0.37362637362637363,
+          "balanced_accuracy": 0.5725,
+          "confusion": {
+            "tn": 178,
+            "fp": 22,
+            "fn": 149,
+            "tp": 51
+          },
+          "batch_inference_ms_mean": 161.2069562106626,
+          "batch_inference_ms_median": 160.77434993349016,
+          "inference_ms_per_patch": 6.448278248426504,
+          "batch_inference_ms": [
+            163.1867999676615,
+            167.6501000765711,
+            149.46400001645088,
+            173.08079986833036,
+            149.05699994415045,
+            159.159499919042,
+            166.18259996175766,
+            157.5304998550564,
+            165.27030011639,
+            185.96350005827844,
+            157.43549983017147,
+            162.38919994793832,
+            157.51360007561743,
+            172.68739989958704,
+            151.16989985108376,
+            141.57059998251498
+          ]
+        }
+      }
+    }
+  }
+}

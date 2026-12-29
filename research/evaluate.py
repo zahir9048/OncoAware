@@ -17,7 +17,7 @@ from torchvision.models import resnet18
 from wilds.datasets.camelyon17_dataset import TEST_CENTER, VAL_CENTER
 
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "dataset" / "camelyon17_v1.0"
 RUN = ROOT / "runs" / "resnet18-20261209-004502"
 CHECKPOINT = RUN / "checkpoints" / "best.pt"
