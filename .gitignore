@@ -1,0 +1,10 @@
+/dataset/
+/runs/
+/.venv/
+/.cache/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.log
+*.tmp
