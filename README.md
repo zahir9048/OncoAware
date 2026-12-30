@@ -14,7 +14,7 @@ OncoAware is an Advanced AI research prototype by Zahir Khan and Muhammad Haris 
 
 The Vue 3, Vite, TypeScript, Tailwind CSS, and ECharts frontend bundles the research results and figures, so its research pages run independently. The FastAPI service performs inference with PyTorch, Torchvision, Pillow, and NumPy. The original experiments are in [research/](research/README.md).
 
-Hospital 1 was used to develop the approach and select cutoffs. The later Hospital 2 evaluation reused the original held-out hospital with fixed configurations. The stain model raised standalone sensitivity from 50.99% to 80.57% with the operating point change. At 20% uncertain-normal referral, 94.04% was the sensitivity within the retained automatic set. Misses went from 20,842 to 8,263 to 2,172. The combined reduction was 89.6%. With the stain classifier and cutoff fixed, referral reduced remaining misses by 73.71%. See [OncoAware_Report.pdf](reports/published/OncoAware_Report.pdf), Tables III and VI–X.
+Hospital 1 was used to develop the approach and select cutoffs. The later Hospital 2 evaluation reused the original held-out hospital with fixed configurations. The stain model raised standalone sensitivity from 50.99% to 80.57% with the operating point change. At 20% uncertain-normal referral, 94.04% was the sensitivity within the retained automatic set. Misses went from 20,842 to 8,263 to 2,172. The combined reduction was 89.6%. With the stain classifier and cutoff fixed, referral reduced remaining misses by 73.71%. See [the conference report](reports/OncoAware_Conference_Report.pdf), Tables III and VI–X.
 
 ## Repository layout
 
@@ -23,7 +23,7 @@ Hospital 1 was used to develop the approach and select cutoffs. The later Hospit
 | [frontend/](frontend/) | Research dashboard, live prediction and model performance interface |
 | [backend/](backend/) | FastAPI, model setup and prediction verification |
 | [research/](research/README.md) | Original training and evaluation scripts with research dependencies |
-| [reports/](reports/README.md) | V4 conference report, academic checks, published research report and proposal |
+| [reports/](reports/README.md) | Latest conference report and academic checks |
 | [evaluations/](evaluations/patchcamelyon-400/README.md) | External 400-patch evaluation and predictions |
 
 ## Start locally
@@ -181,9 +181,9 @@ python -m backend.evaluate_external --sample /path/to/preserved-batch_eval --out
 
 ## Research documents and code
 
-- [Latest conference report (v4)](reports/v4/OncoAware_Conference_Report.pdf) and [editable Word version](reports/v4/OncoAware_Conference_Report.docx)
-- [Academic report](reports/v4/checks/Academic_Report.pdf), [Turnitin report](reports/v4/checks/Turnitin_Report.pdf), and [plagiarism report](reports/v4/checks/Plagiarism_Report.pdf)
-- [Published research report](reports/published/OncoAware_Report.pdf) and [research proposal](reports/proposal/CAMELYON17_WILDS_Research_Proposal_Revised.pdf)
+- [Conference report](reports/OncoAware_Conference_Report.pdf) and [editable Word version](reports/OncoAware_Conference_Report.docx)
+- [Academic report](reports/checks/Academic_Report.pdf), [Turnitin report](reports/checks/Turnitin_Report.pdf), and [plagiarism report](reports/checks/Plagiarism_Report.pdf)
+- [Research proposal](research/proposal/CAMELYON17_WILDS_Research_Proposal_Revised.pdf)
 - [Original research scripts and setup](research/README.md)
 
 The model release assets provide checkpoint weights, inference metadata, and supporting verification files. GitHub's automatic source archives contain the repository files at each release tag. [GitHub release documentation](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)

@@ -22,4 +22,6 @@ python -m pip install torch==2.9.1 torchvision==0.24.1 --index-url https://downl
 python -m pip install -r research/requirements.txt
 ```
 
-The labeled benchmark belongs in `dataset/camelyon17_v1.0/` at the repository root. Preserve original outputs under `runs/` for evaluation and reproduction. The [repository README](../README.md) lists the experiment artifact paths and the [published report](../reports/published/OncoAware_Report.pdf) describes the operating points.
+The labeled benchmark belongs in `dataset/camelyon17_v1.0/` at the repository root. Preserve original outputs under `runs/` for evaluation and reproduction. The [repository README](../README.md) lists the experiment artifact paths and the [conference report](../reports/OncoAware_Conference_Report.pdf) describes the operating points.
+
+[Research proposal PDF](proposal/CAMELYON17_WILDS_Research_Proposal_Revised.pdf) and [editable Word source](proposal/CAMELYON17_WILDS_Research_Proposal_Revised.docx).
